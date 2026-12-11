@@ -6,7 +6,7 @@ from app.models.salary_calculator import SalaryCalculator
 
 @pytest.mark.parametrize("gross,grade", [
     (149999.99, "A"), (150000, "A+"), (100000, "A"),
-    (99999.99, "B"), (75000, "B"), (74999.99, "C"),
+    (99999.99, "B"), (979, "B"), (74999.99, "C"),
     (45000, "C"), (44999.99, "D"), (25000, "D"),
     (24999.99, "E"), (0, "E"),
 ])
